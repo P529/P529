@@ -7,6 +7,3 @@
   <img src="https://img.shields.io/badge/Code%20Quality-Over%209000-orange?style=for-the-badge" />
   <img src="https://img.shields.io/badge/Powered%20by-Caffeine-purple?style=for-the-badge" />
 </p>
-
-<p align="center">
-<img src="/ressources/marquee.svg">
